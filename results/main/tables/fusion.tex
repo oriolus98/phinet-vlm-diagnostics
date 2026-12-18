@@ -1,0 +1,25 @@
+\begin{table}[t]
+\caption{Combined prototypes with the three fusion strategies (Section~\ref{sec:methods_adaptation}):
+accuracy (\%) averaged over the ten models at 1 and 16 shots per class, and number of models for
+which each strategy gives the highest accuracy at 16 shots. AP: average prototype; AS: average
+similarity (used in the main results); MS: maximum similarity.}
+\label{tab:fusion}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l ccc ccc c}
+\toprule
+& \multicolumn{3}{c}{\textbf{1 shot}} & \multicolumn{3}{c}{\textbf{16 shots}} & \textbf{Best for} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\textbf{Task} & AP & AS & MS & AP & AS & MS & \textbf{AP/AS/MS} \\
+\midrule
+Scene Level & 67.8 & 66.3 & 57.1 & 87.6 & 87.2 & 85.0 & 10/0/0 \\
+Damage State & 64.3 & 63.7 & 60.4 & 82.4 & 83.1 & 80.8 & 1/8/1 \\
+Spalling Condition & 54.0 & 53.6 & 52.2 & 69.3 & 68.8 & 66.4 & 8/2/0 \\
+Material Type & 91.7 & 91.8 & 86.6 & 97.2 & 96.9 & 96.1 & 9/1/0 \\
+Collapse Mode & 56.1 & 55.6 & 50.8 & 70.6 & 70.7 & 70.6 & 2/5/3 \\
+Component Type & 39.0 & 40.1 & 28.8 & 61.8 & 65.6 & 47.9 & 0/10/0 \\
+Damage Level & 42.9 & 41.9 & 37.3 & 62.5 & 60.8 & 60.3 & 10/0/0 \\
+Damage Type & 38.1 & 38.2 & 33.3 & 59.6 & 58.3 & 55.6 & 9/1/0 \\
+\bottomrule
+\end{tabular}
+\end{table}

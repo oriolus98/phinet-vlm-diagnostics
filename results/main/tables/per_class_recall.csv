@@ -1,0 +1,97 @@
+task,method,model,class,recall_mean,recall_std
+Scene Level,Zero-shot,siglip2_86M,pixel,0.8430098209127672,0.0
+Scene Level,Zero-shot,siglip2_86M,object,0.8039404794709286,0.0
+Scene Level,Zero-shot,siglip2_86M,structure,0.7990343207621036,0.0
+Damage State,Zero-shot,tipsv2_l14,damaged,0.9158662397723231,0.0
+Damage State,Zero-shot,tipsv2_l14,unharmed,0.7361361361361362,0.0
+Spalling,Zero-shot,siglip_400M,non_spalling,0.6857661394866477,0.0
+Spalling,Zero-shot,siglip_400M,spalling,0.7031317031317031,0.0
+Material Type,Zero-shot,siglip_400M,other,0.9871156158735612,0.0
+Material Type,Zero-shot,siglip_400M,steel,0.8442928039702233,0.0
+Collapse Mode,Zero-shot,siglip_base,global,0.8734177215189873,0.0
+Collapse Mode,Zero-shot,siglip_base,partial,0.14925373134328357,0.0
+Collapse Mode,Zero-shot,siglip_base,none,0.8477508650519031,0.0
+Component Type,Zero-shot,siglip_400M,beam,0.5470459518599562,0.0
+Component Type,Zero-shot,siglip_400M,column,0.5250171350239891,0.0
+Component Type,Zero-shot,siglip_400M,other,0.052307692307692305,0.0
+Component Type,Zero-shot,siglip_400M,wall,0.9146521953626048,0.0
+Damage Level,Zero-shot,siglip2_giant,heavy,0.7876543209876543,0.0
+Damage Level,Zero-shot,siglip2_giant,minor,0.04935064935064935,0.0
+Damage Level,Zero-shot,siglip2_giant,moderate,0.5124653739612188,0.0
+Damage Level,Zero-shot,siglip2_giant,undamaged,0.8528784648187633,0.0
+Damage Type,Zero-shot,siglip_400M,combined,0.8141509433962264,0.0
+Damage Type,Zero-shot,siglip_400M,flexural,0.019138755980861243,0.0
+Damage Type,Zero-shot,siglip_400M,shear,0.02837837837837838,0.0
+Damage Type,Zero-shot,siglip_400M,undamaged,0.8386206896551724,0.0
+Scene Level,Visual Proto,tipsv2_l14,pixel,0.8565713460427496,0.04306241960834467
+Scene Level,Visual Proto,tipsv2_l14,object,0.8290529989896207,0.026403063984438285
+Scene Level,Visual Proto,tipsv2_l14,structure,0.9287354821871331,0.05205643411541028
+Damage State,Visual Proto,siglip2_giant,damaged,0.8463417526384444,0.059717284006443064
+Damage State,Visual Proto,siglip2_giant,unharmed,0.7991524858191524,0.09546074298695277
+Spalling,Visual Proto,tipsv2_so400M,non_spalling,0.6210872007605219,0.08973533440991129
+Spalling,Visual Proto,tipsv2_so400M,spalling,0.8013728013728014,0.07701442558393702
+Material Type,Visual Proto,siglip_400M,other,0.9644562789898643,0.007979998134884573
+Material Type,Visual Proto,siglip_400M,steel,0.9810173697270471,0.004649681063765547
+Collapse Mode,Visual Proto,tipsv2_so400M,global,0.8045710267229252,0.047706560224810825
+Collapse Mode,Visual Proto,tipsv2_so400M,partial,0.6033830845771143,0.06571249060983869
+Collapse Mode,Visual Proto,tipsv2_so400M,none,0.8241061130334489,0.034970988111143055
+Component Type,Visual Proto,tipsv2_l14,beam,0.5540481400437636,0.06452014583880956
+Component Type,Visual Proto,tipsv2_l14,column,0.48782270961846025,0.06972247923891825
+Component Type,Visual Proto,tipsv2_l14,other,0.44533333333333336,0.044146873881497066
+Component Type,Visual Proto,tipsv2_l14,wall,0.4949843775694788,0.06656557407778452
+Damage Level,Visual Proto,tipsv2_so400M,heavy,0.6564609053497943,0.08611204314812164
+Damage Level,Visual Proto,tipsv2_so400M,minor,0.515064935064935,0.04900721949343614
+Damage Level,Visual Proto,tipsv2_so400M,moderate,0.4244690674053555,0.09241293329869227
+Damage Level,Visual Proto,tipsv2_so400M,undamaged,0.7809286898839137,0.06228898342724363
+Damage Type,Visual Proto,tipsv2_so400M,combined,0.48610062893081757,0.07316410943824467
+Damage Type,Visual Proto,tipsv2_so400M,flexural,0.3901913875598087,0.03713837681392958
+Damage Type,Visual Proto,tipsv2_so400M,shear,0.4247297297297298,0.06274710602791748
+Damage Type,Visual Proto,tipsv2_so400M,undamaged,0.7763218390804597,0.06424775054256197
+Scene Level,Combined Proto (avg_similarity),siglip2_giant,pixel,0.9199066050452533,0.024711968628652384
+Scene Level,Combined Proto (avg_similarity),siglip2_giant,object,0.831133461927069,0.02345916550522559
+Scene Level,Combined Proto (avg_similarity),siglip2_giant,structure,0.9065857584061944,0.03504884338585208
+Damage State,Combined Proto (avg_similarity),siglip2_giant,damaged,0.8221095695482035,0.048183607047325
+Damage State,Combined Proto (avg_similarity),siglip2_giant,unharmed,0.8941741741741743,0.05967505376857962
+Spalling,Combined Proto (avg_similarity),tipsv2_so400M,non_spalling,0.6766917293233082,0.09205790936154908
+Spalling,Combined Proto (avg_similarity),tipsv2_so400M,spalling,0.7641498641498641,0.07621339235974658
+Material Type,Combined Proto (avg_similarity),siglip_400M,other,0.9802439443394604,0.004171832401345949
+Material Type,Combined Proto (avg_similarity),siglip_400M,steel,0.9759305210918113,0.005173296617138561
+Collapse Mode,Combined Proto (avg_similarity),tipsv2_l14,global,0.90225035161744,0.02829019465239089
+Collapse Mode,Combined Proto (avg_similarity),tipsv2_l14,partial,0.4409950248756218,0.07109904782245889
+Collapse Mode,Combined Proto (avg_similarity),tipsv2_l14,none,0.8100346020761245,0.030820036913258148
+Component Type,Combined Proto (avg_similarity),siglip_400M,beam,0.6696571845368344,0.04606305092834883
+Component Type,Combined Proto (avg_similarity),siglip_400M,column,0.613205391820882,0.04045941494277228
+Component Type,Combined Proto (avg_similarity),siglip_400M,other,0.14194871794871797,0.0333430986171978
+Component Type,Combined Proto (avg_similarity),siglip_400M,wall,0.8324453214931755,0.0331075541994079
+Damage Level,Combined Proto (avg_similarity),siglip2_giant,heavy,0.7556378600823045,0.03583098544822501
+Damage Level,Combined Proto (avg_similarity),siglip2_giant,minor,0.20134199134199135,0.05330786672700723
+Damage Level,Combined Proto (avg_similarity),siglip2_giant,moderate,0.533056325023084,0.05155955002713184
+Damage Level,Combined Proto (avg_similarity),siglip2_giant,undamaged,0.8919450367211562,0.02651541588384555
+Damage Type,Combined Proto (avg_similarity),siglip_400M,combined,0.7661320754716981,0.029171575848005907
+Damage Type,Combined Proto (avg_similarity),siglip_400M,flexural,0.22169059011164277,0.03883713444161172
+Damage Type,Combined Proto (avg_similarity),siglip_400M,shear,0.1418918918918919,0.04711521334859266
+Damage Type,Combined Proto (avg_similarity),siglip_400M,undamaged,0.8702528735632185,0.040531437625657564
+Scene Level,Tip-Adapter,tipsv2_l14,pixel,0.9568120546890044,0.023963522719433573
+Scene Level,Tip-Adapter,tipsv2_l14,object,0.6973776063194635,0.058071618373464785
+Scene Level,Tip-Adapter,tipsv2_l14,structure,0.9117186480490669,0.022383053212136968
+Damage State,Tip-Adapter,siglip2_giant,damaged,0.8352484287916518,0.03628402525404268
+Damage State,Tip-Adapter,siglip2_giant,unharmed,0.9076543209876544,0.024327012167250958
+Spalling,Tip-Adapter,openclip_vitb32,non_spalling,0.7897588799585169,0.02604866663740285
+Spalling,Tip-Adapter,openclip_vitb32,spalling,0.694994994994995,0.06873814013170557
+Material Type,Tip-Adapter,siglip2_400M,other,0.9832617534215199,0.003628773920317383
+Material Type,Tip-Adapter,siglip2_400M,steel,0.9815136476426799,0.003687699479039772
+Collapse Mode,Tip-Adapter,tipsv2_so400M,global,0.8856540084388187,0.0586660635798703
+Collapse Mode,Tip-Adapter,tipsv2_so400M,partial,0.5534328358208955,0.1333551985308262
+Collapse Mode,Tip-Adapter,tipsv2_so400M,none,0.6273356401384084,0.08669898350019992
+Component Type,Tip-Adapter,siglip_400M,beam,0.6468271334792122,0.06491863472579394
+Component Type,Tip-Adapter,siglip_400M,column,0.5553575508339045,0.04185261122898559
+Component Type,Tip-Adapter,siglip_400M,other,0.05753846153846154,0.022012961995542087
+Component Type,Tip-Adapter,siglip_400M,wall,0.8952146028613714,0.02526223281586544
+Damage Level,Tip-Adapter,siglip2_giant,heavy,0.8023456790123458,0.04773909042730142
+Damage Level,Tip-Adapter,siglip2_giant,minor,0.23489177489177487,0.09646314122520899
+Damage Level,Tip-Adapter,siglip2_giant,moderate,0.44298245614035087,0.11171127388844808
+Damage Level,Tip-Adapter,siglip2_giant,undamaged,0.8309405354181474,0.04019672835878278
+Damage Type,Tip-Adapter,siglip_400M,combined,0.7807232704402516,0.07289168629628708
+Damage Type,Tip-Adapter,siglip_400M,flexural,0.12185007974481656,0.05911304267672641
+Damage Type,Tip-Adapter,siglip_400M,shear,0.23220720720720725,0.14872406937524563
+Damage Type,Tip-Adapter,siglip_400M,undamaged,0.7903448275862067,0.04287927436700254

@@ -1,0 +1,25 @@
+task,fusion,best_model,best,mean_over_models
+Scene Level,avg_prototype,siglip2_giant,0.8877073319600215,0.8757915617608912
+Scene Level,avg_similarity,siglip2_giant,0.8857389181353477,0.8719153124284734
+Scene Level,max_similarity,tipsv2_l14,0.8727428091859313,0.850042267490654
+Damage State,avg_prototype,siglip2_400M,0.8505101880631692,0.8236956453486547
+Damage State,avg_similarity,siglip2_giant,0.8560139399076951,0.8310994945213652
+Damage State,max_similarity,siglip2_giant,0.8241405293397379,0.8078455935449436
+Spalling,avg_prototype,tipsv2_so400M,0.7181049342814049,0.6932611506140918
+Spalling,avg_similarity,tipsv2_so400M,0.7096369316957551,0.6884308338720103
+Spalling,max_similarity,tipsv2_so400M,0.6890002154708038,0.6635358758888171
+Material Type,avg_prototype,siglip2_giant,0.9794699313870577,0.9716184582268264
+Material Type,avg_similarity,siglip_400M,0.979308489169918,0.9693452621193777
+Material Type,max_similarity,siglip_400M,0.968047894524418,0.9605197542490694
+Collapse Mode,avg_prototype,tipsv2_l14,0.7411657559198542,0.7064359441408622
+Collapse Mode,avg_similarity,tipsv2_l14,0.7372495446265938,0.7070157862780813
+Collapse Mode,max_similarity,tipsv2_so400M,0.7483302975106253,0.7055130540376441
+Component Type,avg_prototype,siglip_400M,0.6583099031552639,0.6181357388316151
+Component Type,avg_similarity,siglip_400M,0.6874882849109654,0.656230084348641
+Component Type,max_similarity,tipsv2_l14,0.49507966260543573,0.47872305529522025
+Damage Level,avg_prototype,siglip2_giant,0.6685899164195201,0.6253895928821785
+Damage Level,avg_similarity,siglip2_giant,0.6489440100656061,0.6081935831760582
+Damage Level,max_similarity,tipsv2_so400M,0.629163296486025,0.6034375842545161
+Damage Type,avg_prototype,siglip_400M,0.6334605597964377,0.5957751726644858
+Damage Type,avg_similarity,siglip_400M,0.619311159578335,0.5833369683751363
+Damage Type,max_similarity,tipsv2_so400M,0.5775172664485643,0.5558342420937841

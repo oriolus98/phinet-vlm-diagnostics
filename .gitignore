@@ -1,0 +1,19 @@
+# data and model outputs (large, or contain PHI-Net images)
+raw/
+data/
+embeddings/
+results_revision/
+logs/
+*.npy
+*.npz
+# near-duplicate montages contain dataset images
+**/montage*.png
+# Python / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+# SLURM output
+slurm-*.out
+*.err

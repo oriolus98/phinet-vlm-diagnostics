@@ -1,0 +1,321 @@
+comparison,task,model,mean_diff_pp,p,p_holm,result
+Visual Proto vs ZS,Scene Level,openclip_vitb32,8.79133287556268,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Scene Level,openclip_vitg14,12.27939269092851,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Scene Level,openclip_vith14,10.489967193102919,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Scene Level,siglip2_400M,2.8780041199359108,1.991167664527893e-06,3.4666132883982113e-06,better
+Visual Proto vs ZS,Scene Level,siglip2_86M,3.5954833295185793,1.0244548320770264e-07,3.073364496231079e-07,better
+Visual Proto vs ZS,Scene Level,siglip2_giant,5.019913023575193,3.725290298461914e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Scene Level,siglip_400M,8.105439841306168,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Scene Level,siglip_base,17.07881284809644,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Scene Level,tipsv2_l14,12.048828870069427,1.7333066441991056e-06,3.4666132883982113e-06,better
+Visual Proto vs ZS,Scene Level,tipsv2_so400M,14.007782101167319,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Damage State,openclip_vitb32,24.987912467426458,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Damage State,openclip_vitg14,25.021506389124365,1.7333066441991056e-06,1.3857729865152912e-05,better
+Visual Proto vs ZS,Damage State,openclip_vith14,20.25399516498697,1.7333066441991056e-06,1.3857729865152912e-05,better
+Visual Proto vs ZS,Damage State,siglip2_400M,3.8909296411415695,5.144625902175903e-06,2.5723129510879517e-05,better
+Visual Proto vs ZS,Damage State,siglip2_86M,4.38761734325453,1.597777009010315e-05,6.39110803604126e-05,better
+Visual Proto vs ZS,Damage State,siglip2_giant,3.7666007346708117,0.000130234556670555,0.00039070367001166497,better
+Visual Proto vs ZS,Damage State,siglip_400M,7.229600326520362,8.009374141693115e-08,7.208436727523804e-07,better
+Visual Proto vs ZS,Damage State,siglip_base,0.7108097077014908,0.25343610532581806,0.5068722106516361,n.s.
+Visual Proto vs ZS,Damage State,tipsv2_l14,-1.4257009199083197,0.6583220633652915,0.6583220633652915,n.s.
+Visual Proto vs ZS,Damage State,tipsv2_so400M,21.40529339738155,1.732216233144114e-06,1.3857729865152912e-05,better
+Visual Proto vs ZS,Spalling,openclip_vitb32,2.483839689722044,0.023410143330693245,0.10472201183438301,n.s.
+Visual Proto vs ZS,Spalling,openclip_vitg14,7.919090713208359,4.6566128730773926e-08,4.1909515857696533e-07,better
+Visual Proto vs ZS,Spalling,openclip_vith14,8.785822021116138,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Spalling,siglip2_400M,-0.07595345830640032,0.869297349872067,0.869297349872067,n.s.
+Visual Proto vs ZS,Spalling,siglip2_86M,10.60116354234001,1.7333066441991056e-06,1.3866453153592845e-05,better
+Visual Proto vs ZS,Spalling,siglip2_giant,1.5357681534152072,0.1459994912147522,0.2919989824295044,n.s.
+Visual Proto vs ZS,Spalling,siglip_400M,-4.5006464124111165,0.0014574769884347916,0.010202338919043541,worse
+Visual Proto vs ZS,Spalling,siglip_base,2.7876535229476422,0.036434996873140335,0.109304990619421,n.s.
+Visual Proto vs ZS,Spalling,tipsv2_l14,2.332471450118506,0.02084985189139843,0.10472201183438301,n.s.
+Visual Proto vs ZS,Spalling,tipsv2_so400M,2.561947856065506,0.017453668639063835,0.10472201183438301,n.s.
+Visual Proto vs ZS,Material Type,openclip_vitb32,7.477913807794069,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Material Type,openclip_vitg14,1.4206915108300822,1.1253369783752991e-05,2.2506739567505982e-05,better
+Visual Proto vs ZS,Material Type,openclip_vith14,1.963765191264181,1.732216233144114e-06,1.556053592417618e-05,better
+Visual Proto vs ZS,Material Type,siglip2_400M,4.429795058074356,1.7311263949197288e-06,1.556053592417618e-05,better
+Visual Proto vs ZS,Material Type,siglip2_86M,1.4969281133683132,2.60174464085567e-06,1.556053592417618e-05,better
+Visual Proto vs ZS,Material Type,siglip2_giant,2.7095385443293485,1.7333066441991056e-06,1.556053592417618e-05,better
+Visual Proto vs ZS,Material Type,siglip_400M,1.1906363514058877,1.7289484360195754e-06,1.556053592417618e-05,better
+Visual Proto vs ZS,Material Type,siglip_base,3.186241535494861,1.7333066441991056e-06,1.556053592417618e-05,better
+Visual Proto vs ZS,Material Type,tipsv2_l14,0.7439795506524968,0.002496991400436085,0.002496991400436085,better
+Visual Proto vs ZS,Material Type,tipsv2_so400M,10.446208350150227,1.7311263949197288e-06,1.556053592417618e-05,better
+Visual Proto vs ZS,Collapse Mode,openclip_vitb32,8.928354584092295,1.732216233144114e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Collapse Mode,openclip_vitg14,9.99392835458409,1.7256857880058036e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Collapse Mode,openclip_vith14,7.109896782027934,1.7333066441991056e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Collapse Mode,siglip2_400M,7.650273224043722,1.726772765612998e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Collapse Mode,siglip2_86M,10.136612021857925,1.7159286750586906e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Collapse Mode,siglip2_giant,3.047965998785668,0.00027160100089512686,0.00027160100089512686,better
+Visual Proto vs ZS,Collapse Mode,siglip_400M,5.415907710989677,1.7311263949197288e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Collapse Mode,siglip_base,8.211900425015179,1.732216233144114e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Collapse Mode,tipsv2_l14,18.181542197935638,1.7202594665136766e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Collapse Mode,tipsv2_so400M,15.9077109896782,1.7289484360195754e-06,1.7159286750586905e-05,better
+Visual Proto vs ZS,Component Type,openclip_vitb32,-13.151358950328015,1.732216233144114e-06,8.66108116572057e-06,worse
+Visual Proto vs ZS,Component Type,openclip_vitg14,-18.70196813495783,1.7333066441991056e-06,8.66108116572057e-06,worse
+Visual Proto vs ZS,Component Type,openclip_vith14,-16.879100281162142,1.862645149230957e-09,1.862645149230957e-08,worse
+Visual Proto vs ZS,Component Type,siglip2_400M,-17.040768509840678,1.7333066441991056e-06,8.66108116572057e-06,worse
+Visual Proto vs ZS,Component Type,siglip2_86M,-17.024367385192132,1.7333066441991056e-06,8.66108116572057e-06,worse
+Visual Proto vs ZS,Component Type,siglip2_giant,-10.486566697906907,1.862645149230957e-09,1.862645149230957e-08,worse
+Visual Proto vs ZS,Component Type,siglip_400M,-20.064823492658547,1.862645149230957e-09,1.862645149230957e-08,worse
+Visual Proto vs ZS,Component Type,siglip_base,-19.610278038113087,1.7333066441991056e-06,8.66108116572057e-06,worse
+Visual Proto vs ZS,Component Type,tipsv2_l14,-8.388003748828487,1.862645149230957e-09,1.862645149230957e-08,worse
+Visual Proto vs ZS,Component Type,tipsv2_so400M,-17.886597938144327,1.862645149230957e-09,1.862645149230957e-08,worse
+Visual Proto vs ZS,Damage Level,openclip_vitb32,19.66028579131841,1.7333066441991056e-06,1.384901115935783e-05,better
+Visual Proto vs ZS,Damage Level,openclip_vitg14,15.721218657320032,1.7311263949197288e-06,1.384901115935783e-05,better
+Visual Proto vs ZS,Damage Level,openclip_vith14,18.712141637458437,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Damage Level,siglip2_400M,2.2638626763727894,0.0017073236144460233,0.0034146472288920466,better
+Visual Proto vs ZS,Damage Level,siglip2_86M,20.42059854408197,1.7333066441991056e-06,1.384901115935783e-05,better
+Visual Proto vs ZS,Damage Level,siglip2_giant,1.5224229352026581,0.004532528356861686,0.004532528356861686,better
+Visual Proto vs ZS,Damage Level,siglip_400M,4.747011773164373,6.5306818420991045e-06,1.9592045526297313e-05,better
+Visual Proto vs ZS,Damage Level,siglip_base,15.46688235822774,1.732216233144114e-06,1.384901115935783e-05,better
+Visual Proto vs ZS,Damage Level,tipsv2_l14,20.976903028669003,1.862645149230957e-09,1.862645149230957e-08,better
+Visual Proto vs ZS,Damage Level,tipsv2_so400M,20.50597645367125,1.7311263949197288e-06,1.384901115935783e-05,better
+Visual Proto vs ZS,Damage Type,openclip_vitb32,10.00727008360596,1.7333066441991056e-06,1.7300371292901244e-05,better
+Visual Proto vs ZS,Damage Type,openclip_vitg14,5.547982551799344,2.8733923396889433e-06,1.7300371292901244e-05,better
+Visual Proto vs ZS,Damage Type,openclip_vith14,16.466739367502726,1.7311263949197288e-06,1.7300371292901244e-05,better
+Visual Proto vs ZS,Damage Type,siglip2_400M,4.558342420937842,7.686603674178177e-06,2.3059811022534528e-05,better
+Visual Proto vs ZS,Damage Type,siglip2_86M,18.138858596873863,1.7300371292901245e-06,1.7300371292901244e-05,better
+Visual Proto vs ZS,Damage Type,siglip2_giant,6.019629225736097,1.919722783767457e-06,1.7300371292901244e-05,better
+Visual Proto vs ZS,Damage Type,siglip_400M,-0.7915303525990588,0.2622482471104812,0.2622482471104812,n.s.
+Visual Proto vs ZS,Damage Type,siglip_base,-1.1841148673209756,0.04490191237347746,0.08980382474695492,n.s.
+Visual Proto vs ZS,Damage Type,tipsv2_l14,9.139403853144314,1.7333066441991056e-06,1.7300371292901244e-05,better
+Visual Proto vs ZS,Damage Type,tipsv2_so400M,5.488913122500905,3.5131524482033455e-06,1.7300371292901244e-05,better
+Combined (avg_similarity) vs ZS,Scene Level,openclip_vitb32,10.991989013504238,1.7333066441991056e-06,1.0360636593677988e-05,better
+Combined (avg_similarity) vs ZS,Scene Level,openclip_vitg14,14.62546730754559,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Scene Level,openclip_vith14,13.426413366903175,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Scene Level,siglip2_400M,7.100328068970777,1.732216233144114e-06,1.0360636593677988e-05,better
+Combined (avg_similarity) vs ZS,Scene Level,siglip2_86M,5.725032425421531,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Scene Level,siglip2_giant,9.228503852903035,1.726772765612998e-06,1.0360636593677988e-05,better
+Combined (avg_similarity) vs ZS,Scene Level,siglip_400M,10.030060273136488,1.7333066441991056e-06,1.0360636593677988e-05,better
+Combined (avg_similarity) vs ZS,Scene Level,siglip_base,17.96246280613413,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Scene Level,tipsv2_l14,12.540627145799954,1.732216233144114e-06,1.0360636593677988e-05,better
+Combined (avg_similarity) vs ZS,Scene Level,tipsv2_so400M,14.53711757076372,1.7333066441991056e-06,1.0360636593677988e-05,better
+Combined (avg_similarity) vs ZS,Damage State,openclip_vitb32,24.208345106904027,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Damage State,openclip_vitg14,25.737025525101252,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Damage State,openclip_vith14,22.907287055351475,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Damage State,siglip2_400M,7.657216413927354,1.732216233144114e-06,6.928864932576456e-06,better
+Combined (avg_similarity) vs ZS,Damage State,siglip2_86M,7.902420646133561,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Damage State,siglip2_giant,6.953941791466516,3.725290298461914e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Damage State,siglip_400M,10.020093560641744,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Damage State,siglip_base,3.9945370632005317,2.348795533180237e-06,6.928864932576456e-06,better
+Combined (avg_similarity) vs ZS,Damage State,tipsv2_l14,1.372955323223765,0.008727891454826182,0.008727891454826182,better
+Combined (avg_similarity) vs ZS,Damage State,tipsv2_so400M,22.728642742771026,1.7333066441991056e-06,6.928864932576456e-06,better
+Combined (avg_similarity) vs ZS,Spalling,openclip_vitb32,4.944516268045681,4.968419671058655e-05,0.0002981051802635193,better
+Combined (avg_similarity) vs ZS,Spalling,openclip_vitg14,9.593837535014002,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Spalling,openclip_vith14,10.742296918767508,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Spalling,siglip2_400M,3.5681965093729793,0.011077101410268986,0.022154202820537972,better
+Combined (avg_similarity) vs ZS,Spalling,siglip2_86M,12.170329670329668,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Spalling,siglip2_giant,5.9680025856496375,3.453157842159271e-05,0.000241721048951149,better
+Combined (avg_similarity) vs ZS,Spalling,siglip_400M,-0.8500323206205539,0.338741784915328,0.338741784915328,n.s.
+Combined (avg_similarity) vs ZS,Spalling,siglip_base,5.063025210084035,0.0005054883658885956,0.0015203729271888733,better
+Combined (avg_similarity) vs ZS,Spalling,tipsv2_l14,3.5003232062055543,0.0003800932317972183,0.0015203729271888733,better
+Combined (avg_similarity) vs ZS,Spalling,tipsv2_so400M,4.625619478560659,0.0002943535696072254,0.001471767848036127,better
+Combined (avg_similarity) vs ZS,Material Type,openclip_vitb32,8.368088255078701,1.7333066441991056e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Material Type,openclip_vitg14,2.5341943584914137,1.7278603148724103e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Material Type,openclip_vith14,3.116731692004125,1.7333066441991056e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Material Type,siglip2_400M,5.537468047894527,1.7333066441991056e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Material Type,siglip2_86M,2.5202923897932648,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Material Type,siglip2_giant,4.163863850396883,1.726772765612998e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Material Type,siglip_400M,2.316695815955866,1.7202594665136766e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Material Type,siglip_base,3.709583389389654,1.732216233144114e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Material Type,tipsv2_l14,1.5879635858110228,1.7300371292901245e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Material Type,tipsv2_so400M,10.036324498856446,1.7333066441991056e-06,1.548233519862309e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,openclip_vitb32,9.453551912568308,1.7245993818153558e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,openclip_vitg14,9.07103825136612,1.726772765612998e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,openclip_vith14,7.51669702489375,1.726772765612998e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,siglip2_400M,8.779599271402555,1.7289484360195754e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,siglip2_86M,10.264116575591988,1.7235135468062213e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,siglip2_giant,4.823922282938674,3.506904076379344e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,siglip_400M,6.936854887674556,1.714847401033251e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,siglip_base,8.627808136004855,1.7170105183845441e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,tipsv2_l14,17.622950819672127,1.7094495621956692e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Collapse Mode,tipsv2_so400M,12.990285367334545,1.7191759138770554e-06,1.7094495621956693e-05,better
+Combined (avg_similarity) vs ZS,Component Type,openclip_vitb32,1.6096532333645774,0.0009976259992221979,0.0069833819945553845,better
+Combined (avg_similarity) vs ZS,Component Type,openclip_vitg14,0.14995313964385842,0.5508323134526298,1.0,n.s.
+Combined (avg_similarity) vs ZS,Component Type,openclip_vith14,0.11715089034676329,0.8209963306586536,1.0,n.s.
+Combined (avg_similarity) vs ZS,Component Type,siglip2_400M,1.0395189003436434,0.02066775709396874,0.10333878546984371,n.s.
+Combined (avg_similarity) vs ZS,Component Type,siglip2_86M,0.39050296782255023,0.370740607380867,1.0,n.s.
+Combined (avg_similarity) vs ZS,Component Type,siglip2_giant,5.910652920962196,2.1253203734574536e-06,1.912788336111708e-05,better
+Combined (avg_similarity) vs ZS,Component Type,siglip_400M,1.1059044048734763,0.013663241639733315,0.08197944983839989,n.s.
+Combined (avg_similarity) vs ZS,Component Type,siglip_base,-0.3647297719462639,0.3820215770334531,1.0,n.s.
+Combined (avg_similarity) vs ZS,Component Type,tipsv2_l14,6.55966885348329,1.7333066441991056e-06,1.7333066441991057e-05,better
+Combined (avg_similarity) vs ZS,Component Type,tipsv2_so400M,1.7549203373945665,0.0006148203235023218,0.004918562588018574,better
+Combined (avg_similarity) vs ZS,Damage Level,openclip_vitb32,20.60753123034061,1.7333066441991056e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Level,openclip_vitg14,15.590905005841643,1.7311263949197288e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Level,openclip_vith14,17.845780533836617,1.732216233144114e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Level,siglip2_400M,4.986069920014381,1.7333066441991056e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Level,siglip2_86M,18.66900332524491,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Damage Level,siglip2_giant,4.338995236811359,1.7278603148724103e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Level,siglip_400M,7.31104520535634,1.732216233144114e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Level,siglip_base,15.110092567628291,1.732216233144114e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Level,tipsv2_l14,20.484407297564484,1.732216233144114e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Level,tipsv2_so400M,19.809472454390225,1.732216233144114e-06,1.5550742833851693e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,openclip_vitb32,13.481461286804796,1.732216233144114e-06,1.557033416361112e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,openclip_vitg14,9.889131225009082,1.862645149230957e-09,1.862645149230957e-08,better
+Combined (avg_similarity) vs ZS,Damage Type,openclip_vith14,17.46546710287168,1.7333066441991056e-06,1.557033416361112e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,siglip2_400M,7.437295528898584,1.7333066441991056e-06,1.557033416361112e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,siglip2_86M,16.234096692111958,1.7333066441991056e-06,1.557033416361112e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,siglip2_giant,5.492548164303888,1.7333066441991056e-06,1.557033416361112e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,siglip_400M,4.461105052708103,1.7300371292901245e-06,1.557033416361112e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,siglip_base,3.499636495819701,1.732216233144114e-06,1.557033416361112e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,tipsv2_l14,13.449654671028721,1.732216233144114e-06,1.557033416361112e-05,better
+Combined (avg_similarity) vs ZS,Damage Type,tipsv2_so400M,9.48382406397673,1.7333066441991056e-06,1.557033416361112e-05,better
+Tip-Adapter vs ZS,Scene Level,openclip_vitb32,7.38048371099413,1.7333066441991056e-06,8.66108116572057e-06,better
+Tip-Adapter vs ZS,Scene Level,openclip_vitg14,11.311665522240027,1.732216233144114e-06,8.66108116572057e-06,better
+Tip-Adapter vs ZS,Scene Level,openclip_vith14,10.689402609292738,1.732216233144114e-06,8.66108116572057e-06,better
+Tip-Adapter vs ZS,Scene Level,siglip2_400M,3.6998550392919785,1.732216233144114e-06,8.66108116572057e-06,better
+Tip-Adapter vs ZS,Scene Level,siglip2_86M,3.200427252613109,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Scene Level,siglip2_giant,4.74006256198978,1.7333066441991056e-06,8.66108116572057e-06,better
+Tip-Adapter vs ZS,Scene Level,siglip_400M,6.975509269855798,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Scene Level,siglip_base,14.204013122758827,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Scene Level,tipsv2_l14,10.254215304798965,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Scene Level,tipsv2_so400M,11.9801632715343,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage State,openclip_vitb32,27.01171077831151,1.7333066441991056e-06,1.0399839865194633e-05,better
+Tip-Adapter vs ZS,Damage State,openclip_vitg14,28.15924146808577,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage State,openclip_vith14,23.704122319550404,1.7333066441991056e-06,1.0399839865194633e-05,better
+Tip-Adapter vs ZS,Damage State,siglip2_400M,8.794700323380745,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage State,siglip2_86M,8.90992433518571,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage State,siglip2_giant,8.283884336441558,1.7333066441991056e-06,1.0399839865194633e-05,better
+Tip-Adapter vs ZS,Damage State,siglip_400M,11.836363065523848,1.7333066441991056e-06,1.0399839865194633e-05,better
+Tip-Adapter vs ZS,Damage State,siglip_base,4.996703400207219,1.919722783767457e-06,1.0399839865194633e-05,better
+Tip-Adapter vs ZS,Damage State,tipsv2_l14,1.1679382123010307,0.00011058151721954346,0.00011058151721954346,better
+Tip-Adapter vs ZS,Damage State,tipsv2_so400M,24.64129854635647,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Spalling,openclip_vitb32,12.607196724843783,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Spalling,openclip_vitg14,12.473604826546,1.7333066441991056e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Spalling,openclip_vith14,13.130252100840334,1.7333066441991056e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Spalling,siglip2_400M,4.723120017237663,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Spalling,siglip2_86M,15.574768368886016,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Spalling,siglip2_giant,9.061085972850675,1.7311263949197288e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Spalling,siglip_400M,1.7178409825468661,6.316932110589872e-05,6.316932110589872e-05,better
+Tip-Adapter vs ZS,Spalling,siglip_base,9.074014221073048,1.732216233144114e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Spalling,tipsv2_l14,8.583279465632403,1.732216233144114e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Spalling,tipsv2_so400M,7.923938806291754,1.7333066441991056e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Material Type,openclip_vitb32,9.687429929593256,1.732216233144114e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,openclip_vitg14,3.0472218485133875,1.7300371292901245e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,openclip_vith14,3.626171577200769,1.726772765612998e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,siglip2_400M,5.916408807569848,1.7289484360195754e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,siglip2_86M,3.580429615677832,1.7256857880058036e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,siglip2_giant,4.2468272119826045,1.7235135468062213e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,siglip_400M,2.662899681600067,1.7235135468062213e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,siglip_base,4.808735817749668,1.732216233144114e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,tipsv2_l14,2.1548051482129256,1.7213435893906393e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Material Type,tipsv2_so400M,11.386609264989458,1.7235135468062213e-06,1.721343589390639e-05,better
+Tip-Adapter vs ZS,Collapse Mode,openclip_vitb32,7.22525804493018,1.7300371292901245e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,openclip_vitg14,7.507589556769885,1.7278603148724103e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,openclip_vith14,6.032179720704314,1.7278603148724103e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,siglip2_400M,6.530054644808746,1.7105279932400777e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,siglip2_86M,8.75531268973892,1.7224282827430733e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,siglip2_giant,6.199149969641769,1.9185250858625864e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,siglip_400M,4.945355191256828,1.7311263949197288e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,siglip_base,7.006678809957497,1.726772765612998e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,tipsv2_l14,15.425015179113535,1.7289484360195754e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Collapse Mode,tipsv2_so400M,12.70491803278688,1.7289484360195754e-06,1.7105279932400776e-05,better
+Tip-Adapter vs ZS,Component Type,openclip_vitb32,2.5007810059356492,2.5458715561150074e-06,1.782110089280505e-05,better
+Tip-Adapter vs ZS,Component Type,openclip_vitg14,1.0145267104029971,2.2276373902861387e-06,1.782109912228911e-05,better
+Tip-Adapter vs ZS,Component Type,openclip_vith14,2.0438925335832527,3.896587979247557e-06,1.782110089280505e-05,better
+Tip-Adapter vs ZS,Component Type,siglip2_400M,2.1087160262417988,2.60174464085567e-06,1.782110089280505e-05,better
+Tip-Adapter vs ZS,Component Type,siglip2_86M,1.1301155888784686,1.9185250858625864e-06,1.7266725772763276e-05,better
+Tip-Adapter vs ZS,Component Type,siglip2_giant,6.300374882849104,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Component Type,siglip_400M,1.2222742892845992,3.5057548173318098e-06,1.782110089280505e-05,better
+Tip-Adapter vs ZS,Component Type,siglip_base,0.6529209621993148,2.1045580775523867e-05,2.1045580775523867e-05,better
+Tip-Adapter vs ZS,Component Type,tipsv2_l14,3.355201499531401,3.503455864328954e-06,1.782110089280505e-05,better
+Tip-Adapter vs ZS,Component Type,tipsv2_so400M,0.9582942830365534,7.678098158713569e-06,1.782110089280505e-05,better
+Tip-Adapter vs ZS,Damage Level,openclip_vitb32,17.195110991282466,1.7333066441991056e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Damage Level,openclip_vitg14,9.577604026242472,1.732216233144114e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Damage Level,openclip_vith14,10.372067942841737,1.7333066441991056e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Damage Level,siglip2_400M,3.327941044306644,1.7333066441991056e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Damage Level,siglip2_86M,18.33737755010335,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage Level,siglip2_giant,1.9879572211737213,3.3268943633375272e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Damage Level,siglip_400M,3.8087534825199927,1.7333066441991056e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Damage Level,siglip_base,13.77639974835985,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage Level,tipsv2_l14,18.745394086456372,1.7311263949197288e-06,1.2117884764438101e-05,better
+Tip-Adapter vs ZS,Damage Level,tipsv2_so400M,17.176237979689045,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage Type,openclip_vitb32,10.283533260632494,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage Type,openclip_vitg14,4.830061795710649,1.7333066441991056e-06,1.3857729865152912e-05,better
+Tip-Adapter vs ZS,Damage Type,openclip_vith14,9.498364231188658,1.7333066441991056e-06,1.3857729865152912e-05,better
+Tip-Adapter vs ZS,Damage Type,siglip2_400M,6.190476190476192,1.919722783767457e-06,1.3857729865152912e-05,better
+Tip-Adapter vs ZS,Damage Type,siglip2_86M,16.480370774263903,1.7333066441991056e-06,1.3857729865152912e-05,better
+Tip-Adapter vs ZS,Damage Type,siglip2_giant,7.789894583787711,1.862645149230957e-09,1.862645149230957e-08,better
+Tip-Adapter vs ZS,Damage Type,siglip_400M,2.4082151944747334,9.29035995498376e-06,1.858071990996752e-05,better
+Tip-Adapter vs ZS,Damage Type,siglip_base,2.9216648491457633,1.6377579994825712e-05,1.858071990996752e-05,better
+Tip-Adapter vs ZS,Damage Type,tipsv2_l14,10.15539803707743,1.7333066441991056e-06,1.3857729865152912e-05,better
+Tip-Adapter vs ZS,Damage Type,tipsv2_so400M,7.556343147946197,1.732216233144114e-06,1.3857729865152912e-05,better
+Tip-Adapter vs Combined (avg_similarity),Scene Level,openclip_vitb32,-3.6115053025101096,3.725290298461914e-09,2.9802322387695312e-08,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,openclip_vitg14,-3.313801785305563,1.7333066441991056e-06,5.1999199325973165e-06,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,openclip_vith14,-2.737010757610438,3.725290298461914e-09,2.9802322387695312e-08,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,siglip2_400M,-3.4004730296787975,1.919722783767457e-06,5.1999199325973165e-06,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,siglip2_86M,-2.524605172808423,3.5390257835388184e-08,1.7695128917694092e-07,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,siglip2_giant,-4.488441290913254,1.862645149230957e-09,1.862645149230957e-08,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,siglip_400M,-3.05455100328069,3.725290298461914e-09,2.9802322387695312e-08,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,siglip_base,-3.7584496833752965,1.862645149230957e-09,1.862645149230957e-08,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,tipsv2_l14,-2.2864118410009913,6.910413503646851e-07,2.7641654014587402e-06,worse
+Tip-Adapter vs Combined (avg_similarity),Scene Level,tipsv2_so400M,-2.5569542992294183,5.213504226276105e-06,5.213504226276105e-06,worse
+Tip-Adapter vs Combined (avg_similarity),Damage State,openclip_vitb32,2.8033656714074917,0.00013589213392036818,0.0009512449374425773,better
+Tip-Adapter vs Combined (avg_similarity),Damage State,openclip_vitg14,2.422215942984522,6.146728992462158e-08,6.146728992462158e-07,better
+Tip-Adapter vs Combined (avg_similarity),Damage State,openclip_vith14,0.796835264198927,0.07690656554869255,0.18802760300529098,n.s.
+Tip-Adapter vs Combined (avg_similarity),Damage State,siglip2_400M,1.1374839094533917,0.000241087998622906,0.001446527991737436,better
+Tip-Adapter vs Combined (avg_similarity),Damage State,siglip2_86M,1.00750368905215,0.00467964817953952,0.01871859271815808,better
+Tip-Adapter vs Combined (avg_similarity),Damage State,siglip2_giant,1.32994254497504,2.6885420083999634e-05,0.00022308087933152978,better
+Tip-Adapter vs Combined (avg_similarity),Damage State,siglip_400M,1.8162695048821065,0.000294462494834432,0.00147231247417216,better
+Tip-Adapter vs Combined (avg_similarity),Damage State,siglip_base,1.0021663370066873,0.06267586766843032,0.18802760300529098,n.s.
+Tip-Adapter vs Combined (avg_similarity),Damage State,tipsv2_l14,-0.20501711092273428,0.24494642950594425,0.24494642950594425,n.s.
+Tip-Adapter vs Combined (avg_similarity),Damage State,tipsv2_so400M,1.9126558035854442,2.4786764370169976e-05,0.00022308087933152978,better
+Tip-Adapter vs Combined (avg_similarity),Spalling,openclip_vitb32,7.662680456798103,1.7333066441991056e-06,1.7333066441991057e-05,better
+Tip-Adapter vs Combined (avg_similarity),Spalling,openclip_vitg14,2.879767291531998,0.0014830677458319457,0.008898406474991674,better
+Tip-Adapter vs Combined (avg_similarity),Spalling,openclip_vith14,2.3879551820728286,0.022421767486033074,0.06726530245809922,n.s.
+Tip-Adapter vs Combined (avg_similarity),Spalling,siglip2_400M,1.1549235078646838,0.28008678182959557,0.28008678182959557,n.s.
+Tip-Adapter vs Combined (avg_similarity),Spalling,siglip2_86M,3.404438698556347,0.0004183966666460037,0.002928776666522026,better
+Tip-Adapter vs Combined (avg_similarity),Spalling,siglip2_giant,3.0930833872010344,0.009301122277975082,0.03720448911190033,better
+Tip-Adapter vs Combined (avg_similarity),Spalling,siglip_400M,2.5678733031674206,0.026228994131088257,0.06726530245809922,n.s.
+Tip-Adapter vs Combined (avg_similarity),Spalling,siglip_base,4.010989010989011,0.0003449581563472748,0.0027596652507781982,better
+Tip-Adapter vs Combined (avg_similarity),Spalling,tipsv2_l14,5.082956259426847,1.9719508398179867e-05,0.0001774755755836188,better
+Tip-Adapter vs Combined (avg_similarity),Spalling,tipsv2_so400M,3.2983193277310927,0.0015359768966223925,0.008898406474991674,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,openclip_vitb32,1.3193416745145536,3.5131524482033455e-06,2.459206713742342e-05,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,openclip_vitg14,0.513027490021974,0.0014826379241554782,0.0029652758483109565,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,openclip_vith14,0.509439885196645,0.0006391453216032582,0.0019174359648097745,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,siglip2_400M,0.3789407596753221,0.00024072180468267932,0.0009628872187307173,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,siglip2_86M,1.0601372258845672,2.1253203734574536e-06,1.919722783767457e-05,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,siglip2_giant,0.08296336158572135,0.45560129226262613,0.45560129226262613,n.s.
+Tip-Adapter vs Combined (avg_similarity),Material Type,siglip_400M,0.3462038656442005,3.891525704347392e-06,2.459206713742342e-05,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,siglip_base,1.0991524283600167,1.919722783767457e-06,1.919722783767457e-05,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,tipsv2_l14,0.566841562401903,8.83190788044194e-06,4.4159539402209695e-05,better
+Tip-Adapter vs Combined (avg_similarity),Material Type,tipsv2_so400M,1.3502847661330108,2.1253203734574536e-06,1.919722783767457e-05,better
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,openclip_vitb32,-2.22829386763813,1.177290494329529e-05,0.0001177290494329529,worse
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,openclip_vitg14,-1.5634486945962347,0.0010334534769591173,0.004133813907836469,worse
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,openclip_vith14,-1.4845173041894346,0.0024599751024762303,0.007379925307428691,worse
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,siglip2_400M,-2.249544626593807,1.178543774848109e-05,0.0001177290494329529,worse
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,siglip2_86M,-1.5088038858530666,5.067351658994845e-05,0.00030404109953969074,worse
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,siglip2_giant,1.3752276867030955,0.016103587743170396,0.03220717548634079,better
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,siglip_400M,-1.9914996964177287,1.636914369566529e-05,0.00013095314956532232,worse
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,siglip_base,-1.621129326047359,2.2599614576902642e-05,0.00015819730203831849,worse
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,tipsv2_l14,-2.1979356405585944,0.00011475262375417293,0.0005737631187708647,worse
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,tipsv2_so400M,-0.2853673345476608,0.5169259554303627,0.5169259554303627,n.s.
+Tip-Adapter vs Combined (avg_similarity),Component Type,openclip_vitb32,0.8911277725710719,0.05444973548098895,0.2177989419239558,n.s.
+Tip-Adapter vs Combined (avg_similarity),Component Type,openclip_vitg14,0.8645735707591388,0.017509448879421467,0.12256614215595027,n.s.
+Tip-Adapter vs Combined (avg_similarity),Component Type,openclip_vith14,1.9267416432364892,1.1259382846859185e-05,0.00011259382846859185,better
+Tip-Adapter vs Combined (avg_similarity),Component Type,siglip2_400M,1.0691971258981554,0.025216704242721513,0.15130022545632907,n.s.
+Tip-Adapter vs Combined (avg_similarity),Component Type,siglip2_86M,0.7396126210559184,0.10200163430697945,0.30600490292093835,n.s.
+Tip-Adapter vs Combined (avg_similarity),Component Type,siglip2_giant,0.38972196188690855,0.3817984350025654,0.7635968700051308,n.s.
+Tip-Adapter vs Combined (avg_similarity),Component Type,siglip_400M,0.11636988441112273,0.861205254269412,0.861205254269412,n.s.
+Tip-Adapter vs Combined (avg_similarity),Component Type,siglip_base,1.0176507341455787,0.014792787188226563,0.1183422975058125,n.s.
+Tip-Adapter vs Combined (avg_similarity),Component Type,tipsv2_l14,-3.2044673539518906,6.61530668034902e-05,0.0005953776012314119,worse
+Tip-Adapter vs Combined (avg_similarity),Component Type,tipsv2_so400M,-0.7966260543580131,0.03500413766710627,0.17502068833553136,n.s.
+Tip-Adapter vs Combined (avg_similarity),Damage Level,openclip_vitb32,-3.412420239058146,3.2391399145126343e-06,1.9434839487075806e-05,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Level,openclip_vitg14,-6.0133009795991725,3.725290298461914e-09,3.725290298461914e-08,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Level,openclip_vith14,-7.473712590994879,2.351977194551935e-06,1.6463840361863543e-05,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Level,siglip2_400M,-1.6581288757077368,4.855788332435886e-05,0.00024278941662179428,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Level,siglip2_86M,-0.3316257751415476,0.9917939134989235,0.9917939134989235,n.s.
+Tip-Adapter vs Combined (avg_similarity),Damage Level,siglip2_giant,-2.351038015637637,4.6566128730773926e-08,3.725290298461914e-07,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Level,siglip_400M,-3.5022917228363446,9.313225746154785e-09,8.381903171539307e-08,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Level,siglip_base,-1.3336928192684443,0.12043491695112332,0.24086983390224664,n.s.
+Tip-Adapter vs Combined (avg_similarity),Damage Level,tipsv2_l14,-1.7390132111081151,0.011404223900753999,0.034212671702262,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Level,tipsv2_so400M,-2.6332344747011773,0.0018640067428350449,0.0074560269713401794,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Type,openclip_vitb32,-3.1979280261723018,0.0001670796676806518,0.000835398338403259,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Type,openclip_vitg14,-5.059069429298437,3.725290298461914e-09,3.725290298461914e-08,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Type,openclip_vith14,-7.967102871683027,3.5390257835388184e-08,3.1851232051849365e-07,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Type,siglip2_400M,-1.2468193384223925,0.01209351669923487,0.03628055009770461,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Type,siglip2_86M,0.246274082151944,0.7303419969975948,0.7303419969975948,n.s.
+Tip-Adapter vs Combined (avg_similarity),Damage Type,siglip2_giant,2.297346419483822,4.326153666938114e-06,3.460922933550491e-05,better
+Tip-Adapter vs Combined (avg_similarity),Damage Type,siglip_400M,-2.0528898582333683,5.144625902175903e-06,3.601238131523132e-05,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Type,siglip_base,-0.5779716466739367,0.30860205846196165,0.6172041169239233,n.s.
+Tip-Adapter vs Combined (avg_similarity),Damage Type,tipsv2_l14,-3.294256633951291,1.3966113328933716e-05,8.37966799736023e-05,worse
+Tip-Adapter vs Combined (avg_similarity),Damage Type,tipsv2_so400M,-1.9274809160305342,0.0015908781667007064,0.006363512666802826,worse

@@ -1,0 +1,33 @@
+comparison,task,better,n.s.,worse
+Combined (avg_similarity) vs ZS,Collapse Mode,10,0,0
+Combined (avg_similarity) vs ZS,Component Type,4,6,0
+Combined (avg_similarity) vs ZS,Damage Level,10,0,0
+Combined (avg_similarity) vs ZS,Damage State,10,0,0
+Combined (avg_similarity) vs ZS,Damage Type,10,0,0
+Combined (avg_similarity) vs ZS,Material Type,10,0,0
+Combined (avg_similarity) vs ZS,Scene Level,10,0,0
+Combined (avg_similarity) vs ZS,Spalling,9,1,0
+Tip-Adapter vs Combined (avg_similarity),Collapse Mode,1,1,8
+Tip-Adapter vs Combined (avg_similarity),Component Type,1,8,1
+Tip-Adapter vs Combined (avg_similarity),Damage Level,0,2,8
+Tip-Adapter vs Combined (avg_similarity),Damage State,7,3,0
+Tip-Adapter vs Combined (avg_similarity),Damage Type,1,2,7
+Tip-Adapter vs Combined (avg_similarity),Material Type,9,1,0
+Tip-Adapter vs Combined (avg_similarity),Scene Level,0,0,10
+Tip-Adapter vs Combined (avg_similarity),Spalling,7,3,0
+Tip-Adapter vs ZS,Collapse Mode,10,0,0
+Tip-Adapter vs ZS,Component Type,10,0,0
+Tip-Adapter vs ZS,Damage Level,10,0,0
+Tip-Adapter vs ZS,Damage State,10,0,0
+Tip-Adapter vs ZS,Damage Type,10,0,0
+Tip-Adapter vs ZS,Material Type,10,0,0
+Tip-Adapter vs ZS,Scene Level,10,0,0
+Tip-Adapter vs ZS,Spalling,10,0,0
+Visual Proto vs ZS,Collapse Mode,10,0,0
+Visual Proto vs ZS,Component Type,0,0,10
+Visual Proto vs ZS,Damage Level,10,0,0
+Visual Proto vs ZS,Damage State,8,2,0
+Visual Proto vs ZS,Damage Type,8,2,0
+Visual Proto vs ZS,Material Type,10,0,0
+Visual Proto vs ZS,Scene Level,10,0,0
+Visual Proto vs ZS,Spalling,3,6,1

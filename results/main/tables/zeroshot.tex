@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\caption{Zero-shot accuracy (\%) per model and task, with the main prompt set of each model
+(Table~\ref{tab:prompts}; shortened prompts for \texttt{siglip\_400M}). Bold indicates the best
+result per task across all models.}
+\label{tab:zeroshot}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccccccc}
+\toprule
+\textbf{Family} & \textbf{Model}
+  & \textbf{Scene} & \textbf{Damage} & \textbf{Spalling}
+  & \textbf{Material} & \textbf{Collapse} & \textbf{Component}
+  & \textbf{Damage} & \textbf{Damage} \\
+  & & \textbf{Level} & \textbf{State} & \textbf{Condition}
+  & \textbf{Type} & \textbf{Mode} & \textbf{Type}
+  & \textbf{Level} & \textbf{Type} \\
+\midrule
+\multirow{2}{*}{TIPSv2}  & \texttt{tipsv2\_l14} & 75.2 & \textbf{83.1} & 64.5 & 95.5 & 56.1 & 57.9 & 40.7 & 48.4 \\
+  & \texttt{tipsv2\_so400M} & 73.3 & 60.4 & 66.3 & 86.1 & 58.9 & 66.2 & 42.4 & 52.3 \\
+\midrule
+\multirow{5}{*}{SigLIP / SigLIP~2}  & \texttt{siglip2\_400M} & 80.7 & 77.9 & 65.4 & 92.4 & 61.3 & 65.7 & 58.6 & 51.8 \\
+  & \texttt{siglip2\_86M} & \textbf{81.5} & 74.7 & 55.5 & 94.6 & 62.7 & 64.9 & 38.6 & 35.3 \\
+  & \texttt{siglip2\_giant} & 79.3 & 78.6 & 64.2 & 93.7 & 59.5 & 57.7 & \textbf{60.6} & 51.7 \\
+  & \texttt{siglip\_400M} & 76.6 & 74.8 & \textbf{69.2} & \textbf{95.6} & 61.7 & \textbf{67.6} & 56.5 & \textbf{57.5} \\
+  & \texttt{siglip\_base} & 68.0 & 76.8 & 63.0 & 91.9 & \textbf{64.6} & 66.5 & 41.8 & 54.2 \\
+\midrule
+\multirow{3}{*}{OpenCLIP}  & \texttt{openclip\_vitg14} & 71.8 & 56.0 & 58.8 & 94.3 & 60.7 & 66.7 & 45.0 & 49.8 \\
+  & \texttt{openclip\_vith14} & 73.4 & 60.8 & 59.3 & 94.1 & 63.6 & 65.3 & 42.3 & 39.9 \\
+  & \texttt{openclip\_vitb32} & 75.9 & 54.5 & 62.8 & 87.3 & 61.9 & 59.4 & 36.9 & 41.7 \\
+\bottomrule
+\end{tabular}
+\end{table*}

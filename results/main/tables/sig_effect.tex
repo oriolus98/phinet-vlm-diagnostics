@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\caption{Paired comparisons between methods at 16 shots. For each pair, the first column gives the
+difference in accuracy averaged over the ten models (percentage points), and the second the number of
+models for which the first method is significantly better / not significantly different / significantly
+worse (paired Wilcoxon signed-rank test over 30 trials, Holm-corrected across the ten models, $\alpha = 0.05$).
+ZS: zero-shot; VP: visual prototypes; CP: combined prototypes; TA: Tip-Adapter.}
+\label{tab:sig_effect}
+\centering\small
+\begin{tabular}{l cc cc cc cc}
+\toprule
+& \multicolumn{2}{c}{\textbf{VP $-$ ZS}} & \multicolumn{2}{c}{\textbf{CP $-$ ZS}} & \multicolumn{2}{c}{\textbf{TA $-$ ZS}} & \multicolumn{2}{c}{\textbf{TA $-$ CP}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+\textbf{Task} & $\Delta$ & B/N/W & $\Delta$ & B/N/W & $\Delta$ & B/N/W & $\Delta$ & B/N/W \\
+\midrule
+Scene Level & $+9.4$ & 10/0/0 & $+11.6$ & 10/0/0 & $+8.4$ & 10/0/0 & $-3.2$ & 0/0/10 \\
+Damage State & $+11.0$ & 8/2/0 & $+13.3$ & 10/0/0 & $+14.8$ & 10/0/0 & $+1.4$ & 7/3/0 \\
+Spalling Condition & $+3.4$ & 3/6/1 & $+5.9$ & 9/1/0 & $+9.5$ & 10/0/0 & $+3.6$ & 7/3/0 \\
+Material Type & $+3.5$ & 10/0/0 & $+4.4$ & 10/0/0 & $+5.1$ & 10/0/0 & $+0.7$ & 9/1/0 \\
+Collapse Mode & $+9.5$ & 10/0/0 & $+9.6$ & 10/0/0 & $+8.2$ & 10/0/0 & $-1.4$ & 1/1/8 \\
+Component Type & $-15.9$ & 0/0/10 & $+1.8$ & 4/6/0 & $+2.1$ & 10/0/0 & $+0.3$ & 1/8/1 \\
+Damage Level & $+14.0$ & 10/0/0 & $+14.5$ & 10/0/0 & $+11.4$ & 10/0/0 & $-3.0$ & 0/2/8 \\
+Damage Type & $+7.3$ & 8/2/0 & $+10.1$ & 10/0/0 & $+7.8$ & 10/0/0 & $-2.3$ & 1/2/7 \\
+\bottomrule
+\end{tabular}
+\end{table*}
